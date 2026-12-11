@@ -46,16 +46,26 @@ Tracks deletion details, recovery details and the number of successful recovery 
 
 Accidental-Record-Deletion-Recovery/
 │
+
 ├── Documentation/
+
 ├── Screenshots/
+
 │   ├── A-Data-Model/
+
 │   ├── B-Account-Actions/
+
 │   ├── C-Security/
+
 │   ├── D-Flows/
+
 │   ├── Testing/
+
 │   └── Record-Recovery-History/
+
 │
 ├── Salesforce-Metadata/
+
 └── README.md
 
 
